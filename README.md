@@ -1,0 +1,1 @@
+# Fastest Run-Length Encoder
